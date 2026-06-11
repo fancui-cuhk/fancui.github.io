@@ -9,7 +9,7 @@ redirect_from:
 
 Biography
 ======
-I am a fourth-year Ph.D. student in the Department of Computer Science and Engineering at the Chinese University of Hong Kong, supervised by Prof. Eric Lo. My research interests include vector databases, distributed systems, and serverless computing. Previously, I got my M.S. degree from University College London and B.S. degree in Computer Science from Chu Kochen Honors College, Zhejiang University, supervised by Prof. Ling Chen.
+I am a Ph.D. student in the Department of Computer Science and Engineering at the Chinese University of Hong Kong, supervised by Prof. Eric Lo. My research interests lie in cloud databases and distributed systems, with a focus on cloud vector databases, geo-distributed databases, distributed protocols, and serverless computing. Previously, I got my M.S. degree from UCL, and my B.S. degree in Computer Science from Chu Kochen Honors College, Zhejiang University, supervised by Prof. Ling Chen.
 
 Publications
 ======
@@ -22,6 +22,9 @@ Ziliang Lai, **Fan Cui**, Hua Fan, Eric Lo, Wenchao Zhou, and Feifei Li
 Experiences
 ======
 * Mar 2025 - Present: Research Intern, Alibaba Cloud
+* Jan 2022 - Jul 2022: Research Assistant, CUHK
+* Sep 2021 - Nov 2021: Software Engineer, HPC-AI Tech
+* Jul 2019 - Sep 2019: Summer Intern, HKU
 
 Professional Services
 ======
